@@ -1,63 +1,30 @@
-# Cyber Security Internship — CodeOrbit Tech
+# 🛡️ CodeOrbit Tech Cyber Security Internship
 
-Welcome to my project repository for the **1-Month Cyber Security Internship** at **CodeOrbit Tech** (`@CodeOrbitTech`). This repository contains hands-on, beginner-friendly cybersecurity tools and awareness deliverables covering password security, classical cryptography, and phishing detection.
+Welcome to my repository! This contains my completed tasks and project files for the **Cyber Security Internship** at [CodeOrbit Tech](https://www.codeorbittech.in/).
 
----
-
-## Repository Structure
-
-```text
-CodeOrbit_CyberSecurityInternship/
-├── password_checker.py                     # Task 1: Password Strength Checker
-├── caesar_cipher.py                        # Task 2: Caesar Cipher Encryption & Decryption Tool
-├── Phishing_Email_Identifier_Task3.pptx    # Task 3: Phishing Email Identifier Slide Deck
-└── README.md                               # Project Documentation
-```
+## 👨‍💻 About Me
+- **Name:** Mayuresh Chandrakant Changde
+- **Domain:** Cyber Security
+- **Goal:** Identifying vulnerabilities, implementing security measures, and conducting risk assessments.
 
 ---
 
-## Tasks Overview
+## 📂 Tasks Overview
 
-### Task 1: Password Strength Checker (`password_checker.py`)
-A lightweight Python CLI utility built using pure string operations (zero external dependencies) that evaluates password complexity and guides users on strengthening weak credentials.
-* **Checks Performed:** Minimum length (8+ characters), uppercase letters (`A–Z`), lowercase letters (`a–z`), digits (`0–9`), and special characters (`!@#$%^&*`, etc.).
-* **Output:** Classifies passwords as **WEAK**, **MODERATE**, or **STRONG** and lists actionable tips for any missing criteria.
+### 📁 Task 1: Password Strength Checker
+- **Objective:** Built a Python script using basic string operations to evaluate password strength based on length, uppercase/lowercase letters, digits, and special characters, with actionable improvement tips.
+- **Focus Areas:** Python, Password Security, Input Validation.
+- **Files:** Located in the `Task-1` folder (`password_checker.py`).
 
-**How to Run:**
-```bash
-python password_checker.py
-```
+### 📁 Task 2: Caesar Cipher Encryption Tool
+- **Objective:** Created a Python program that encrypts and decrypts messages using the Caesar Cipher algorithm with a user-defined shift key.
+- **Focus Areas:** Python, Classical Cryptography, Encryption & Decryption.
+- **Files:** Located in the `Task-2` folder (`caesar_cipher.py`).
 
----
-
-### Task 2: Caesar Cipher Encryption Tool (`caesar_cipher.py`)
-A Python implementation of the classical Caesar Cipher substitution algorithm that demonstrates how shift-based encryption and decryption work while preserving spaces, digits, and punctuation.
-* **Features:** Supports custom integer shift keys, handles both uppercase and lowercase characters with wrap-around modulo arithmetic, and displays original, encrypted, and decrypted text side by side.
-
-**How to Run:**
-```bash
-python caesar_cipher.py
-```
+### 📁 Task 3: Phishing Email Identifier
+- **Objective:** Designed a presentation and 6-point checklist analysing sample phishing and legitimate emails to identify spoofed domains, artificial urgency, and masked links.
+- **Focus Areas:** Social Engineering, Phishing Detection, Security Awareness.
+- **Files:** Located in the `Task-3` folder (`Phishing_Email_Identifier_Task3.pptx`).
 
 ---
-
-### Task 3: Phishing Email Identifier (`Phishing_Email_Identifier_Task3.pptx`)
-An 8-slide cybersecurity awareness presentation and email audit report designed to help users identify social engineering attacks before clicking malicious links or attachments.
-* **Highlights:**
-  * Overview of psychological triggers and technical deception used in phishing.
-  * A **6-Point Phishing Identification Checklist** (spoofed domains, artificial urgency, masked/shortened URLs, generic greetings, sensitive data requests, and risky attachments).
-  * Detailed red-flag audits of **3 phishing email samples** (Fake Bank KYC Alert, Fake IT Password Expiry, Fake Courier Fee Notice) alongside **1 legitimate security alert** (GitHub SSH key notice) for comparison.
-  * Actionable best practices for staying protected.
-
----
-
-## Prerequisites
-* **Python 3.6+** (for Tasks 1 and 2 — uses only Python's standard built-in functions).
-* Microsoft PowerPoint, LibreOffice Impress, or Google Slides (to view Task 3).
-
----
-
-## Author & Acknowledgment
-* **Intern:** Mayuresh Chandrakant Changde
-* **Program:** Cyber Security Internship (1-Month Track)
-* **Organization:** [CodeOrbit Tech](https://www.codeorbittech.in) (`@CodeOrbitTech`)
+*This project was completed as part of the CodeOrbit Tech Internship Program.*
